@@ -1,4 +1,4 @@
-name: CI
+name: DevSecOps CI/CD Pipeline
 
 on:
   pull_request:
